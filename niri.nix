@@ -99,13 +99,7 @@
       _children = [
         {
           window-rule = {
-            _children = [
-              {
-                match._props.app-id = "^steam_app_.*$";
-              }
-              { match._props.app-id = "cs2"; }
-            ];
-            variable-refresh-rate = true;
+            variable-refresh-rate = "fullscreen-only";
           };
         }
         {
